@@ -1,0 +1,4 @@
+import os
+
+user=os.environ.get("USER")
+print(user)
