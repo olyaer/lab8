@@ -1,0 +1,13 @@
+import random
+
+def generate_numbers(n):
+    with open("/Users/ola676767/Desktop/output.txt", "w") as file:
+        for i in range(n):
+            number = random.randint(1, 1000)
+            file.write(str(number) + " ")
+
+n = int(input("Enter the number of random numbers: "))
+
+generate_numbers(n)
+
+print("Numbers saved to output.txt")
