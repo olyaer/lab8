@@ -1,0 +1,20 @@
+n = int(input())
+days = list(map(int, input().split()))
+
+weeks = []
+
+count = 0
+
+for i in range(n):
+    if days[i] == 1:
+        count += 1
+    else:
+        if count > 0:
+            weeks.append(count)
+            count = 0
+
+if count > 0:
+    weeks.append(count)
+
+print(len(weeks))
+print(*weeks)
